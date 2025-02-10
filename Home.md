@@ -1,3 +1,3 @@
 Welcome to the hello wiki!
 
-simply type something
+You could reach me via wechat ID: wxid_mo6z9gslow0d22
